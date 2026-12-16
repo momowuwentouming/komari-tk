@@ -1,0 +1,4 @@
+bin/
+theme/
+*.db
+bootstrap.json
